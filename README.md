@@ -21,17 +21,17 @@ The sample knowledge base consists of five help-center documents for **PixelPort
 
 ## Installation and Launch
 
-Requirements: Python 3.10 or newer and a free Groq API key from [console.groq.com](https://console.groq.com/keys).
-
 ```bash
 git clone https://github.com/arturanismayil/RAG-system.git
 cd RAG-system
-python3 -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
+python3.12 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env               # add your key: GROQ_API_KEY=...
+cp .env.example .env
 streamlit run app.py
 ```
+
+Before the last command, open `.env` and add your key: `GROQ_API_KEY=your_key`. Any Python 3.10+ can be used instead of `python3.12`. On Windows, activate with `.venv\Scripts\activate` and use `copy` instead of `cp`.
 
 The application opens at http://localhost:8501. The embedding model downloads automatically on the first run.
 
@@ -62,4 +62,4 @@ Response times in testing were 0.5–2.2 seconds.
 
 ## Note on AI Usage
 
-AI tools (Claude) were used to assist with planning, coding and debugging, as encouraged in the assignment. All components were tested and understood by the author.
+AI tools (Claude and Claude Code) were used to assist with planning, coding, debugging and testing, as encouraged in the assignment. All components were tested and understood by the author.
