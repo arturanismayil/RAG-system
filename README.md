@@ -21,6 +21,8 @@ The sample knowledge base consists of five help-center documents for **PixelPort
 
 ## Installation and Launch
 
+Requirements: Python 3.10 or newer and a free Groq API key from [console.groq.com](https://console.groq.com/keys).
+
 ```bash
 git clone https://github.com/arturanismayil/RAG-system.git
 cd RAG-system
