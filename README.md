@@ -37,6 +37,12 @@ Before the last command, open `.env` and add your key: `GROQ_API_KEY=your_key`. 
 
 The application opens at http://localhost:8501. The embedding model downloads automatically on the first run.
 
+To run it again later, once the setup above has been done, run this from the folder that contains `RAG-system`:
+
+```bash
+cd RAG-system && source .venv/bin/activate && streamlit run app.py
+```
+
 ## Example Questions and Answers
 
 | Question | Answer | Result |
